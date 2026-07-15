@@ -1,0 +1,2 @@
+# Lalminthang-Ngaihte-
+Pi mine
